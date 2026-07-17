@@ -1,0 +1,10 @@
+﻿ansible
+screenshots
+scripts
+website
+dir_root.txt
+Dockerfile
+git_remote.txt
+git_status.txt
+Jenkinsfile
+README.md
